@@ -54,6 +54,7 @@ Jika mendaftarkan akun baru , cara memverifikasinya menggunakan log adalah:
 <img width="1898" height="1057" alt="ambil verif" src="https://github.com/user-attachments/assets/7d0c3574-b00d-49c2-8416-dad196c23217" />
 
 ### 3. Dashboard Admin
+Pada halaman ini admin bisa melakukan penambahan anime melalui tombol tambah anime, melihat daftar dengan tombol daftar anime dan ekspor laporan berformat pdf dengan tombol ekspor pdf serta dapat melihat jumlah anime dan user yang telah bertambah.
 <img width="1477" height="1034" alt="dashboard admin" src="https://github.com/user-attachments/assets/104c108b-9f3e-410f-a9ff-63eccad7de49" />
 
 ### 4. CRUD Data Anime
